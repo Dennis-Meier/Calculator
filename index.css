@@ -1,0 +1,107 @@
+/*  Dennis Meier 
+    1 APR 2026 : 00:28
+    Calculator based on tutorial - CSS
+*/
+
+@import url("https://use.typekit.net/njx7drz.css");
+
+:root{
+    /* === COLOURS === */
+    /* green */
+    --green: hsl(81, 26%, 57%);
+    /* light green */
+    --l-green: hsl(80, 13%, 82%);
+    --l-green-hover: hsl(80, 13%, 72%);
+    --l-green-active: hsl(80, 13%, 62%);
+    /* dark green */
+    --d-green: hsl(111, 41%, 13%);
+    /* orange */
+    --orange: hsl(13, 66%, 44%);
+    --orange-hover: hsl(13, 66%, 54%);
+    --orange-active: hsl(13, 66%, 64%);
+
+    /* === FONTS === */
+    /* headlines */
+    --headline: lores-15-narrow, sans-serif;
+    --headline-bold: lores-15-bold-alt-oakland, sans-serif;
+    /* paragraph */
+    --paragraph: realist, sans-serif;
+}
+
+body{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(0, 0%, 95%);
+    font-family: var(--paragraph);
+}
+
+h1{
+    font: 5rem var(--headline-bold);
+    color: var(--d-green);
+    margin: 0 0 16px;
+}
+h2{
+    font: 3rem var(--headline-bold);
+    color: var(--d-green);
+    margin: 0;
+}
+a{
+    color: var(--orange);
+    margin: 0 0 16px;
+}
+
+button{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: none;
+    background-color: var(--l-green);
+    color: var(--green);
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color: var(--l-green-hover);
+}
+button:active{
+    background-color: var(--l-green-active);
+}
+
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 25px;
+}
+
+#calculator{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--green);
+    border-radius: 15px;
+    max-width: 500px;
+    overflow: hidden;
+}
+
+#display{
+    width: 100%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+    border: none;
+    background-color: var(--d-green);
+    color: var(--l-green);
+}
+
+.operator-btn{
+    background-color: var(--orange);
+}
+.operator-btn:hover{
+    background-color: var(--orange-hover);
+}
+.operator-btn:active{
+    background-color: var(--orange-active);
+}
